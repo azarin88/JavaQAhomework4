@@ -1,5 +1,5 @@
 public class BmiService {
-    public int calculate(int WeightInKilograms, int HeightInCentimeters) {
-        return (10000 * WeightInKilograms) / (HeightInCentimeters * HeightInCentimeters);
+    public int calculate(int weightInKilograms, int heightInCentimeters) {
+        return (10000 * weightInKilograms) / (heightInCentimeters * heightInCentimeters);
     }
 }
